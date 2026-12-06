@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T12:54:07",
+ "updated": "2026-12-06T12:14:15",
  "hotels": [
   {
    "hotelNo": 27859,
@@ -9,7 +9,7 @@
    "area": "三重県",
    "lat": 34.850694,
    "lng": 136.45457,
-   "review": 4.07,
+   "review": 4.08,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=27859"
   },
   {
@@ -20,7 +20,7 @@
    "area": "三重県",
    "lat": 34.869141,
    "lng": 136.53428,
-   "review": 4.13,
+   "review": 4.15,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=7614"
   },
   {
@@ -42,7 +42,7 @@
    "area": "京都市",
    "lat": 35.00355,
    "lng": 135.77621,
-   "review": 4.22,
+   "review": 4.23,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=1834"
   },
   {
@@ -75,7 +75,7 @@
    "area": "京都市",
    "lat": 34.987954,
    "lng": 135.76095,
-   "review": 3.93,
+   "review": 3.92,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=29357"
   },
   {
@@ -86,7 +86,7 @@
    "area": "京都市",
    "lat": 34.988229,
    "lng": 135.75634,
-   "review": 3.98,
+   "review": 3.97,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=162951"
   },
   {
@@ -152,7 +152,7 @@
    "area": "兵庫県",
    "lat": 34.829247,
    "lng": 134.69337,
-   "review": 4.1,
+   "review": 4.09,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=108889"
   },
   {
@@ -174,7 +174,7 @@
    "area": "神戸市",
    "lat": 34.693845,
    "lng": 135.19047,
-   "review": 4.24,
+   "review": 4.23,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=178361"
   },
   {
@@ -185,7 +185,7 @@
    "area": "北海道",
    "lat": 43.798889,
    "lng": 143.88434,
-   "review": 3.99,
+   "review": 4,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=8742"
   },
   {
@@ -207,7 +207,7 @@
    "area": "北海道",
    "lat": 42.353205,
    "lng": 141.01973,
-   "review": 3.91,
+   "review": 3.93,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=74543"
   },
   {
@@ -240,7 +240,7 @@
    "area": "札幌市",
    "lat": 43.054525,
    "lng": 141.34816,
-   "review": 4.26,
+   "review": 4.27,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=140800"
   },
   {
@@ -251,7 +251,7 @@
    "area": "札幌市",
    "lat": 43.057585,
    "lng": 141.34714,
-   "review": 4.15,
+   "review": 4.14,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=16008"
   },
   {
@@ -273,7 +273,7 @@
    "area": "札幌市",
    "lat": 43.053369,
    "lng": 141.35793,
-   "review": 3.74,
+   "review": 3.65,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=11233"
   },
   {
@@ -284,7 +284,7 @@
    "area": "札幌市",
    "lat": 43.064488,
    "lng": 141.35333,
-   "review": 3.84,
+   "review": 3.85,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=147185"
   },
   {
@@ -295,7 +295,7 @@
    "area": "札幌市",
    "lat": 43.072759,
    "lng": 141.34997,
-   "review": 4.23,
+   "review": 4.24,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=934"
   },
   {
@@ -339,7 +339,7 @@
    "area": "千葉県",
    "lat": 35.60598,
    "lng": 140.11953,
-   "review": 4.04,
+   "review": 4.01,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=182195"
   },
   {
@@ -350,7 +350,7 @@
    "area": "千葉県",
    "lat": 35.729769,
    "lng": 140.07426,
-   "review": 4.05,
+   "review": 4.04,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=30805"
   },
   {
@@ -361,7 +361,7 @@
    "area": "千葉県",
    "lat": 35.614371,
    "lng": 140.11445,
-   "review": 4.27,
+   "review": 4.26,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=178671"
   },
   {
@@ -372,7 +372,7 @@
    "area": "千葉県",
    "lat": 35.706372,
    "lng": 139.95811,
-   "review": 4.06,
+   "review": 4.07,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=182688"
   },
   {
@@ -383,7 +383,7 @@
    "area": "千葉県",
    "lat": 35.644108,
    "lng": 140.03706,
-   "review": 4.35,
+   "review": 4.36,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=51637"
   },
   {
@@ -394,7 +394,7 @@
    "area": "和歌山県",
    "lat": 34.234644,
    "lng": 135.17472,
-   "review": 4,
+   "review": 4.01,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=136120"
   },
   {
@@ -460,7 +460,7 @@
    "area": "埼玉県",
    "lat": 35.814669,
    "lng": 139.80333,
-   "review": 3.9,
+   "review": 3.91,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=184625"
   },
   {
@@ -471,7 +471,7 @@
    "area": "埼玉県",
    "lat": 36.142399,
    "lng": 139.39086,
-   "review": 4.24,
+   "review": 4.25,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=198893"
   },
   {
@@ -482,7 +482,7 @@
    "area": "大分県",
    "lat": 33.27892,
    "lng": 131.49937,
-   "review": 4.18,
+   "review": 4.19,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=183506"
   },
   {
@@ -520,13 +520,13 @@
   },
   {
    "hotelNo": 179017,
-   "name": "アパホテル〈なんば南　恵美須町駅〉（新世界）",
+   "name": "アパホテル〈なんば南　新世界〉（恵美須町駅前）（旧なんば南　恵美須町駅）",
    "prefecture": "大阪府",
    "address": "大阪府大阪市浪速区日本橋5-6-14",
    "area": "大阪市",
    "lat": 34.655627,
    "lng": 135.50581,
-   "review": 4.19,
+   "review": 4.17,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=179017"
   },
   {
@@ -537,7 +537,7 @@
    "area": "大阪市",
    "lat": 34.669436,
    "lng": 135.49854,
-   "review": 4.12,
+   "review": 4.09,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=136119"
   },
   {
@@ -614,7 +614,7 @@
    "area": "大阪市",
    "lat": 34.69843,
    "lng": 135.48955,
-   "review": 3.87,
+   "review": 3.85,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=172704"
   },
   {
@@ -647,7 +647,7 @@
    "area": "大阪市",
    "lat": 34.683154,
    "lng": 135.51552,
-   "review": 4.29,
+   "review": 4.28,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=1023"
   },
   {
@@ -658,7 +658,7 @@
    "area": "大阪府",
    "lat": 34.738566,
    "lng": 135.58172,
-   "review": 4.21,
+   "review": 4.2,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=183341"
   },
   {
@@ -680,7 +680,7 @@
    "area": "大阪市",
    "lat": 34.683815,
    "lng": 135.49859,
-   "review": 3.95,
+   "review": 3.97,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=52162"
   },
   {
@@ -691,7 +691,7 @@
    "area": "大阪市",
    "lat": 34.685915,
    "lng": 135.50479,
-   "review": 4.07,
+   "review": 4.06,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=164557"
   },
   {
@@ -713,7 +713,7 @@
    "area": "大阪府",
    "lat": 34.757166,
    "lng": 135.49662,
-   "review": 4.22,
+   "review": 4.24,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=179719"
   },
   {
@@ -724,7 +724,7 @@
    "area": "大阪市",
    "lat": 34.733593,
    "lng": 135.50426,
-   "review": 4.26,
+   "review": 4.25,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=179018"
   },
   {
@@ -735,7 +735,7 @@
    "area": "大阪市",
    "lat": 34.730407,
    "lng": 135.49786,
-   "review": null,
+   "review": 4.1,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=182440"
   },
   {
@@ -746,7 +746,7 @@
    "area": "大阪市",
    "lat": 34.730477,
    "lng": 135.49677,
-   "review": 4.02,
+   "review": 4.01,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=166135"
   },
   {
@@ -768,7 +768,7 @@
    "area": "大阪市",
    "lat": 34.689545,
    "lng": 135.50532,
-   "review": 4.33,
+   "review": 4.34,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=168427"
   },
   {
@@ -845,7 +845,7 @@
    "area": "仙台市",
    "lat": 38.26845,
    "lng": 140.86624,
-   "review": 3.99,
+   "review": 4.04,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=68125"
   },
   {
@@ -856,7 +856,7 @@
    "area": "仙台市",
    "lat": 38.255052,
    "lng": 140.88228,
-   "review": 4.26,
+   "review": 4.25,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=70226"
   },
   {
@@ -867,7 +867,7 @@
    "area": "宮城県",
    "lat": 38.571375,
    "lng": 140.96556,
-   "review": 4.12,
+   "review": 4.11,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=141069"
   },
   {
@@ -878,7 +878,7 @@
    "area": "仙台市",
    "lat": 38.262712,
    "lng": 140.88293,
-   "review": 4.26,
+   "review": 4.27,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=168213"
   },
   {
@@ -889,7 +889,7 @@
    "area": "宮崎県",
    "lat": 32.580545,
    "lng": 131.67017,
-   "review": 3.97,
+   "review": 3.96,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=158888"
   },
   {
@@ -900,7 +900,7 @@
    "area": "宮崎県",
    "lat": 32.58877,
    "lng": 131.67179,
-   "review": 3.92,
+   "review": 3.93,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=158887"
   },
   {
@@ -911,7 +911,7 @@
    "area": "宮崎県",
    "lat": 31.735614,
    "lng": 131.07422,
-   "review": 3.57,
+   "review": 3.6,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=11111"
   },
   {
@@ -922,7 +922,7 @@
    "area": "宮崎県",
    "lat": 31.915529,
    "lng": 131.42342,
-   "review": 4.16,
+   "review": 4.14,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=939"
   },
   {
@@ -933,7 +933,7 @@
    "area": "富山県",
    "lat": 36.700335,
    "lng": 137.21716,
-   "review": 3.97,
+   "review": 3.95,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=411"
   },
   {
@@ -977,7 +977,7 @@
    "area": "富山県",
    "lat": 36.741333,
    "lng": 137.01727,
-   "review": 4.14,
+   "review": 4.13,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=178645"
   },
   {
@@ -1010,7 +1010,7 @@
    "area": "山口県",
    "lat": 34.169385,
    "lng": 132.22347,
-   "review": 3.53,
+   "review": 3.52,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=199179"
   },
   {
@@ -1021,7 +1021,7 @@
    "area": "山口県",
    "lat": 34.057022,
    "lng": 131.56604,
-   "review": 4.18,
+   "review": 4.19,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=75378"
   },
   {
@@ -1032,7 +1032,7 @@
    "area": "山形県",
    "lat": 38.739029,
    "lng": 139.83536,
-   "review": 4.06,
+   "review": 4.03,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=158411"
   },
   {
@@ -1043,7 +1043,7 @@
    "area": "山梨県",
    "lat": 35.622177,
    "lng": 138.57185,
-   "review": 3.79,
+   "review": 3.81,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=19695"
   },
   {
@@ -1054,7 +1054,7 @@
    "area": "岐阜県",
    "lat": 35.366414,
    "lng": 136.61667,
-   "review": 3.98,
+   "review": 3.97,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=2119"
   },
   {
@@ -1065,7 +1065,7 @@
    "area": "岐阜県",
    "lat": 35.316688,
    "lng": 136.68543,
-   "review": 3.83,
+   "review": 3.81,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=162692"
   },
   {
@@ -1098,7 +1098,7 @@
    "area": "岡山県",
    "lat": 34.660409,
    "lng": 133.91652,
-   "review": 4.2,
+   "review": 4.19,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=199176"
   },
   {
@@ -1120,7 +1120,7 @@
    "area": "岩手県",
    "lat": 39.702927,
    "lng": 141.13743,
-   "review": 4.28,
+   "review": 4.27,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=196889"
   },
   {
@@ -1153,7 +1153,7 @@
    "area": "広島市",
    "lat": 34.399881,
    "lng": 132.47401,
-   "review": 4.16,
+   "review": 4.17,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=191892"
   },
   {
@@ -1164,7 +1164,7 @@
    "area": "徳島県",
    "lat": 34.072522,
    "lng": 134.55236,
-   "review": 3.93,
+   "review": 3.92,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=7503"
   },
   {
@@ -1175,7 +1175,7 @@
    "area": "愛媛県",
    "lat": 33.844799,
    "lng": 132.75845,
-   "review": 4.21,
+   "review": 4.23,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=144531"
   },
   {
@@ -1208,7 +1208,7 @@
    "area": "名古屋市",
    "lat": 35.170885,
    "lng": 136.89931,
-   "review": 4.25,
+   "review": 4.24,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=183701"
   },
   {
@@ -1241,7 +1241,7 @@
    "area": "名古屋市",
    "lat": 35.167563,
    "lng": 136.91332,
-   "review": 4.1,
+   "review": 4.11,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=161261"
   },
   {
@@ -1263,7 +1263,7 @@
    "area": "名古屋市",
    "lat": 35.172506,
    "lng": 136.87879,
-   "review": 4.21,
+   "review": 4.2,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=182742"
   },
   {
@@ -1274,7 +1274,7 @@
    "area": "名古屋市",
    "lat": 35.173026,
    "lng": 136.87895,
-   "review": 4.18,
+   "review": 4.17,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=179997"
   },
   {
@@ -1285,7 +1285,7 @@
    "area": "名古屋市",
    "lat": 35.167621,
    "lng": 136.87877,
-   "review": 4.27,
+   "review": 4.26,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=181105"
   },
   {
@@ -1307,7 +1307,7 @@
    "area": "愛知県",
    "lat": 34.764581,
    "lng": 137.38338,
-   "review": 3.94,
+   "review": 3.93,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=80884"
   },
   {
@@ -1329,7 +1329,7 @@
    "area": "新潟県",
    "lat": 37.648958,
    "lng": 138.93667,
-   "review": 4.14,
+   "review": 4.15,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=75269"
   },
   {
@@ -1340,7 +1340,7 @@
    "area": "新潟県",
    "lat": 37.914854,
    "lng": 139.05969,
-   "review": 3.94,
+   "review": 3.96,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=16460"
   },
   {
@@ -1395,7 +1395,7 @@
    "area": "東京23区",
    "lat": 35.704692,
    "lng": 139.77392,
-   "review": 4.35,
+   "review": 4.34,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=188775"
   },
   {
@@ -1406,7 +1406,7 @@
    "area": "東京23区",
    "lat": 35.713574,
    "lng": 139.7827,
-   "review": 4.22,
+   "review": 4.2,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=171999"
   },
   {
@@ -1428,7 +1428,7 @@
    "area": "東京23区",
    "lat": 35.710277,
    "lng": 139.77706,
-   "review": 4.15,
+   "review": 4.14,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=182687"
   },
   {
@@ -1439,7 +1439,7 @@
    "area": "東京23区",
    "lat": 35.715954,
    "lng": 139.7804,
-   "review": 4.06,
+   "review": 4.07,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=151067"
   },
   {
@@ -1472,7 +1472,7 @@
    "area": "東京23区",
    "lat": 35.560812,
    "lng": 139.72199,
-   "review": 4.21,
+   "review": 4.19,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=182180"
   },
   {
@@ -1483,7 +1483,7 @@
    "area": "東京23区",
    "lat": 35.711458,
    "lng": 139.77302,
-   "review": 3.96,
+   "review": 3.93,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=151189"
   },
   {
@@ -1505,7 +1505,7 @@
    "area": "東京23区",
    "lat": 35.68826,
    "lng": 139.78164,
-   "review": 4.14,
+   "review": 4.12,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=129632"
   },
   {
@@ -1516,7 +1516,7 @@
    "area": "東京23区",
    "lat": 35.688113,
    "lng": 139.78408,
-   "review": 4.36,
+   "review": 4.34,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=178644"
   },
   {
@@ -1538,7 +1538,7 @@
    "area": "東京23区",
    "lat": 35.675639,
    "lng": 139.77818,
-   "review": 4.27,
+   "review": 4.25,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=188020"
   },
   {
@@ -1560,7 +1560,7 @@
    "area": "東京都(23区外)",
    "lat": 35.656934,
    "lng": 139.33379,
-   "review": 3.56,
+   "review": 3.58,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=179044"
   },
   {
@@ -1571,7 +1571,7 @@
    "area": "東京都(23区外)",
    "lat": 35.6567,
    "lng": 139.33042,
-   "review": 3.71,
+   "review": 3.73,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=168607"
   },
   {
@@ -1582,7 +1582,7 @@
    "area": "東京23区",
    "lat": 35.66232,
    "lng": 139.7323,
-   "review": 4.1,
+   "review": 4.07,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=149399"
   },
   {
@@ -1615,7 +1615,7 @@
    "area": "東京23区",
    "lat": 35.638034,
    "lng": 139.73937,
-   "review": 4.32,
+   "review": 4.31,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=149341"
   },
   {
@@ -1637,7 +1637,7 @@
    "area": "東京23区",
    "lat": 35.586456,
    "lng": 139.72999,
-   "review": 4.18,
+   "review": 4.17,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=193381"
   },
   {
@@ -1648,7 +1648,7 @@
    "area": "東京23区",
    "lat": 35.691121,
    "lng": 139.78056,
-   "review": 4.02,
+   "review": 4.03,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=135970"
   },
   {
@@ -1681,7 +1681,7 @@
    "area": "東京23区",
    "lat": 35.703142,
    "lng": 139.7672,
-   "review": 4.11,
+   "review": 4.12,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=153602"
   },
   {
@@ -1692,7 +1692,7 @@
    "area": "東京23区",
    "lat": 35.695933,
    "lng": 139.70122,
-   "review": 4.18,
+   "review": 4.17,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=149094"
   },
   {
@@ -1703,7 +1703,7 @@
    "area": "東京23区",
    "lat": 35.695833,
    "lng": 139.70282,
-   "review": 4.27,
+   "review": 4.25,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=172880"
   },
   {
@@ -1725,7 +1725,7 @@
    "area": "東京23区",
    "lat": 35.661379,
    "lng": 139.75532,
-   "review": 4.23,
+   "review": 4.2,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=129907"
   },
   {
@@ -1736,7 +1736,7 @@
    "area": "東京23区",
    "lat": 35.666893,
    "lng": 139.75331,
-   "review": 4.2,
+   "review": 4.17,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=145305"
   },
   {
@@ -1747,7 +1747,7 @@
    "area": "東京23区",
    "lat": 35.692504,
    "lng": 139.7832,
-   "review": 4.23,
+   "review": 4.25,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=179996"
   },
   {
@@ -1769,7 +1769,7 @@
    "area": "東京23区",
    "lat": 35.693676,
    "lng": 139.78124,
-   "review": 4.17,
+   "review": 4.19,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=166134"
   },
   {
@@ -1780,7 +1780,7 @@
    "area": "東京23区",
    "lat": 35.686358,
    "lng": 139.79157,
-   "review": 4.04,
+   "review": 4.03,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=109470"
   },
   {
@@ -1791,7 +1791,7 @@
    "area": "東京23区",
    "lat": 35.698214,
    "lng": 139.7495,
-   "review": 4.16,
+   "review": 4.18,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=135913"
   },
   {
@@ -1802,7 +1802,7 @@
    "area": "東京23区",
    "lat": 35.689052,
    "lng": 139.82113,
-   "review": 4.22,
+   "review": 4.23,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=5071"
   },
   {
@@ -1835,7 +1835,7 @@
    "area": "東京23区",
    "lat": 35.697933,
    "lng": 139.70461,
-   "review": 4.29,
+   "review": 4.3,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=147545"
   },
   {
@@ -1846,7 +1846,7 @@
    "area": "東京23区",
    "lat": 35.69798,
    "lng": 139.70387,
-   "review": 4.2,
+   "review": 4.21,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=180333"
   },
   {
@@ -1857,7 +1857,7 @@
    "area": "東京23区",
    "lat": 35.698022,
    "lng": 139.70511,
-   "review": 4.26,
+   "review": 4.25,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=160689"
   },
   {
@@ -1868,7 +1868,7 @@
    "area": "東京23区",
    "lat": 35.698311,
    "lng": 139.70727,
-   "review": 4.06,
+   "review": 4.07,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=138038"
   },
   {
@@ -1890,7 +1890,7 @@
    "area": "東京23区",
    "lat": 35.702342,
    "lng": 139.753,
-   "review": 4.34,
+   "review": 4.33,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=195932"
   },
   {
@@ -1901,7 +1901,7 @@
    "area": "東京23区",
    "lat": 35.682899,
    "lng": 139.74001,
-   "review": 4.23,
+   "review": 4.24,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=145463"
   },
   {
@@ -1945,7 +1945,7 @@
    "area": "東京23区",
    "lat": 35.710425,
    "lng": 139.79005,
-   "review": 4.26,
+   "review": 4.28,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=162808"
   },
   {
@@ -1956,7 +1956,7 @@
    "area": "東京23区",
    "lat": 35.705675,
    "lng": 139.79431,
-   "review": 4.13,
+   "review": 4.14,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=129965"
   },
   {
@@ -1967,7 +1967,7 @@
    "area": "東京23区",
    "lat": 35.70622,
    "lng": 139.79454,
-   "review": 4.42,
+   "review": 4.44,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=184763"
   },
   {
@@ -1978,7 +1978,7 @@
    "area": "東京23区",
    "lat": 35.70262,
    "lng": 139.79058,
-   "review": 4.25,
+   "review": 4.26,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=184277"
   },
   {
@@ -1989,7 +1989,7 @@
    "area": "東京23区",
    "lat": 35.710058,
    "lng": 139.79523,
-   "review": 4.31,
+   "review": 4.33,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=164549"
   },
   {
@@ -2000,7 +2000,7 @@
    "area": "東京23区",
    "lat": 35.709597,
    "lng": 139.7952,
-   "review": 4.14,
+   "review": 4.12,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=183041"
   },
   {
@@ -2022,7 +2022,7 @@
    "area": "東京23区",
    "lat": 35.700126,
    "lng": 139.7878,
-   "review": 4.12,
+   "review": 4.11,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=147970"
   },
   {
@@ -2033,7 +2033,7 @@
    "area": "東京23区",
    "lat": 35.708186,
    "lng": 139.79555,
-   "review": 4.15,
+   "review": 4.13,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=167943"
   },
   {
@@ -2044,7 +2044,7 @@
    "area": "東京23区",
    "lat": 35.65622,
    "lng": 139.69502,
-   "review": 4.18,
+   "review": 4.2,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=138039"
   },
   {
@@ -2066,7 +2066,7 @@
    "area": "東京都(23区外)",
    "lat": 35.542134,
    "lng": 139.45058,
-   "review": 4.16,
+   "review": 4.18,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=153151"
   },
   {
@@ -2077,7 +2077,7 @@
    "area": "東京23区",
    "lat": 35.694601,
    "lng": 139.76218,
-   "review": 4.24,
+   "review": 4.23,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=147585"
   },
   {
@@ -2110,7 +2110,7 @@
    "area": "東京23区",
    "lat": 35.701656,
    "lng": 139.77136,
-   "review": 4.31,
+   "review": 4.3,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=191718"
   },
   {
@@ -2121,7 +2121,7 @@
    "area": "東京23区",
    "lat": 35.698351,
    "lng": 139.77665,
-   "review": 4.21,
+   "review": 4.19,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=138036"
   },
   {
@@ -2143,7 +2143,7 @@
    "area": "東京23区",
    "lat": 35.697423,
    "lng": 139.77699,
-   "review": 4.34,
+   "review": 4.33,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=183213"
   },
   {
@@ -2154,7 +2154,7 @@
    "area": "東京23区",
    "lat": 35.700695,
    "lng": 139.77066,
-   "review": 3.93,
+   "review": 3.94,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=162836"
   },
   {
@@ -2176,19 +2176,8 @@
    "area": "東京23区",
    "lat": 35.763203,
    "lng": 139.8263,
-   "review": 4.21,
+   "review": 4.22,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=173227"
-  },
-  {
-   "hotelNo": 184276,
-   "name": "アパホテル〈羽田　穴守稲荷駅前〉",
-   "prefecture": "東京都",
-   "address": "東京都大田区羽田4-14-4",
-   "area": "東京23区",
-   "lat": 35.549249,
-   "lng": 139.74703,
-   "review": 4.25,
-   "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=184276"
   },
   {
    "hotelNo": 188130,
@@ -2198,7 +2187,7 @@
    "area": "東京23区",
    "lat": 35.677459,
    "lng": 139.77821,
-   "review": 4.31,
+   "review": 4.3,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=188130"
   },
   {
@@ -2220,7 +2209,7 @@
    "area": "東京23区",
    "lat": 35.56125,
    "lng": 139.71942,
-   "review": 4.06,
+   "review": 4.05,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=158707"
   },
   {
@@ -2231,7 +2220,7 @@
    "area": "東京23区",
    "lat": 35.656976,
    "lng": 139.72368,
-   "review": 4.02,
+   "review": 4.01,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=8591"
   },
   {
@@ -2286,7 +2275,7 @@
    "area": "東京23区",
    "lat": 35.674359,
    "lng": 139.77173,
-   "review": 4.11,
+   "review": 4.09,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=144960"
   },
   {
@@ -2319,7 +2308,7 @@
    "area": "東京23区",
    "lat": 35.700308,
    "lng": 139.74824,
-   "review": 4.17,
+   "review": 4.19,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=164802"
   },
   {
@@ -2330,7 +2319,7 @@
    "area": "東京23区",
    "lat": 35.738424,
    "lng": 139.74589,
-   "review": 4.29,
+   "review": 4.28,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=171997"
   },
   {
@@ -2341,7 +2330,7 @@
    "area": "東京23区",
    "lat": 35.727178,
    "lng": 139.77275,
-   "review": 4,
+   "review": 4.01,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=158522"
   },
   {
@@ -2352,7 +2341,7 @@
    "area": "東京23区",
    "lat": 35.6641,
    "lng": 139.86028,
-   "review": 4.15,
+   "review": 4.16,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=165001"
   },
   {
@@ -2374,7 +2363,7 @@
    "area": "東京23区",
    "lat": 35.697348,
    "lng": 139.79438,
-   "review": 4.29,
+   "review": 4.3,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=176595"
   },
   {
@@ -2396,7 +2385,7 @@
    "area": "東京23区",
    "lat": 35.657889,
    "lng": 139.81886,
-   "review": 4.26,
+   "review": 4.25,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=74637"
   },
   {
@@ -2409,6 +2398,17 @@
    "lng": 139.68352,
    "review": 4.34,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=165625"
+  },
+  {
+   "hotelNo": 184276,
+   "name": "アパホテル＜羽田空港　穴守稲荷駅前＞（旧羽田　穴守稲荷駅前）",
+   "prefecture": "東京都",
+   "address": "東京都大田区羽田4-14-1",
+   "area": "東京23区",
+   "lat": 35.549249,
+   "lng": 139.74703,
+   "review": 4.24,
+   "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=184276"
   },
   {
    "hotelNo": 180424,
@@ -2429,7 +2429,7 @@
    "area": "栃木県",
    "lat": 36.558255,
    "lng": 139.90178,
-   "review": 4.1,
+   "review": 4.11,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=30679"
   },
   {
@@ -2473,7 +2473,7 @@
    "area": "沖縄県",
    "lat": 26.219845,
    "lng": 127.67605,
-   "review": 4.13,
+   "review": 4.11,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=183849"
   },
   {
@@ -2484,7 +2484,7 @@
    "area": "滋賀県",
    "lat": 34.98604,
    "lng": 135.92583,
-   "review": 4.08,
+   "review": 4.07,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=1175"
   },
   {
@@ -2495,7 +2495,7 @@
    "area": "滋賀県",
    "lat": 35.257297,
    "lng": 136.23693,
-   "review": 3.8,
+   "review": 3.83,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=1597"
   },
   {
@@ -2506,7 +2506,7 @@
    "area": "熊本県",
    "lat": 32.797041,
    "lng": 130.70356,
-   "review": 4.03,
+   "review": 4.02,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=79363"
   },
   {
@@ -2517,7 +2517,7 @@
    "area": "石川県",
    "lat": 36.300826,
    "lng": 136.31442,
-   "review": 4.25,
+   "review": 4.24,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=2124"
   },
   {
@@ -2528,7 +2528,7 @@
    "area": "石川県",
    "lat": 36.399768,
    "lng": 136.45,
-   "review": 4.02,
+   "review": 3.97,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=2123"
   },
   {
@@ -2550,7 +2550,7 @@
    "area": "石川県",
    "lat": 36.557529,
    "lng": 136.6543,
-   "review": 4.09,
+   "review": 4.1,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=2120"
   },
   {
@@ -2572,7 +2572,7 @@
    "area": "石川県",
    "lat": 36.554388,
    "lng": 136.64684,
-   "review": 3.97,
+   "review": 3.99,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=2121"
   },
   {
@@ -2583,7 +2583,7 @@
    "area": "石川県",
    "lat": 36.577716,
    "lng": 136.64674,
-   "review": 4.1,
+   "review": 4.11,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=547"
   },
   {
@@ -2627,7 +2627,7 @@
    "area": "横浜市",
    "lat": 35.446606,
    "lng": 139.63679,
-   "review": 4.12,
+   "review": 4.11,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=32077"
   },
   {
@@ -2660,7 +2660,7 @@
    "area": "神奈川県",
    "lat": 35.596898,
    "lng": 139.34585,
-   "review": 3.96,
+   "review": 3.94,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=143287"
   },
   {
@@ -2671,7 +2671,7 @@
    "area": "神奈川県",
    "lat": 35.594096,
    "lng": 139.34774,
-   "review": 4.13,
+   "review": 4.12,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=171895"
   },
   {
@@ -2715,7 +2715,7 @@
    "area": "福井県",
    "lat": 36.065013,
    "lng": 136.21526,
-   "review": 3.95,
+   "review": 3.94,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=2128"
   },
   {
@@ -2737,7 +2737,7 @@
    "area": "福岡市",
    "lat": 33.593318,
    "lng": 130.41489,
-   "review": 4.11,
+   "review": 4.1,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=183275"
   },
   {
@@ -2748,7 +2748,7 @@
    "area": "福岡市",
    "lat": 33.591529,
    "lng": 130.41581,
-   "review": 3.97,
+   "review": 3.99,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=183042"
   },
   {
@@ -2759,7 +2759,7 @@
    "area": "福岡市",
    "lat": 33.586982,
    "lng": 130.41478,
-   "review": 4.01,
+   "review": 3.99,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=183058"
   },
   {
@@ -2770,7 +2770,7 @@
    "area": "福岡市",
    "lat": 33.58636,
    "lng": 130.41799,
-   "review": 3.84,
+   "review": 3.89,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=56325"
   },
   {
@@ -2803,7 +2803,7 @@
    "area": "福岡市",
    "lat": 33.589002,
    "lng": 130.40451,
-   "review": 3.69,
+   "review": 3.79,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=202100"
   },
   {
@@ -2825,7 +2825,7 @@
    "area": "福岡市",
    "lat": 33.582183,
    "lng": 130.40813,
-   "review": 4.04,
+   "review": 4.03,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=182"
   },
   {
@@ -2847,7 +2847,7 @@
    "area": "福岡市",
    "lat": 33.590499,
    "lng": 130.42473,
-   "review": 4.14,
+   "review": 4.15,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=182017"
   },
   {
@@ -2858,7 +2858,7 @@
    "area": "福島県",
    "lat": 37.753596,
    "lng": 140.45781,
-   "review": 4.3,
+   "review": 4.31,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=160664"
   },
   {
@@ -2869,7 +2869,7 @@
    "area": "福島県",
    "lat": 37.75084,
    "lng": 140.46446,
-   "review": 3.85,
+   "review": 3.83,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=14047"
   },
   {
@@ -2880,7 +2880,7 @@
    "area": "福島県",
    "lat": 37.396213,
    "lng": 140.38672,
-   "review": 4.18,
+   "review": 4.17,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=70327"
   },
   {
@@ -2902,7 +2902,7 @@
    "area": "群馬県",
    "lat": 36.321932,
    "lng": 139.1945,
-   "review": 4.18,
+   "review": 4.17,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=15201"
   },
   {
@@ -2924,7 +2924,7 @@
    "area": "群馬県",
    "lat": 36.295577,
    "lng": 139.37188,
-   "review": 4.05,
+   "review": 4.06,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=197750"
   },
   {
@@ -2946,7 +2946,7 @@
    "area": "群馬県",
    "lat": 36.325406,
    "lng": 139.01421,
-   "review": 4.26,
+   "review": 4.05,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=197229"
   },
   {
@@ -2968,7 +2968,7 @@
    "area": "茨城県",
    "lat": 36.394345,
    "lng": 140.52933,
-   "review": 4.29,
+   "review": 4.28,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=178978"
   },
   {
@@ -2979,7 +2979,7 @@
    "area": "茨城県",
    "lat": 36.368325,
    "lng": 140.47654,
-   "review": 3.82,
+   "review": 3.83,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=151370"
   },
   {
@@ -2990,7 +2990,7 @@
    "area": "茨城県",
    "lat": 36.375854,
    "lng": 140.47258,
-   "review": 3.89,
+   "review": 3.9,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=2736"
   },
   {
@@ -3001,7 +3001,7 @@
    "area": "茨城県",
    "lat": 36.193047,
    "lng": 139.71175,
-   "review": 4.21,
+   "review": 4.19,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=172372"
   },
   {
@@ -3034,7 +3034,7 @@
    "area": "長崎県",
    "lat": 32.74726,
    "lng": 129.87167,
-   "review": 4.07,
+   "review": 4.06,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=70850"
   },
   {
@@ -3045,7 +3045,7 @@
    "area": "長野県",
    "lat": 36.343059,
    "lng": 138.63851,
-   "review": 3.92,
+   "review": 3.93,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=109519"
   },
   {
@@ -3056,7 +3056,7 @@
    "area": "長野県",
    "lat": 36.648763,
    "lng": 138.18919,
-   "review": 4.05,
+   "review": 4.07,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=182713"
   },
   {
@@ -3100,7 +3100,7 @@
    "area": "青森県",
    "lat": 40.507308,
    "lng": 141.48789,
-   "review": 4.44,
+   "review": 4.43,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=158733"
   },
   {
@@ -3111,7 +3111,7 @@
    "area": "青森県",
    "lat": 40.51261,
    "lng": 141.49581,
-   "review": 4.17,
+   "review": 4.19,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=27739"
   },
   {
@@ -3144,7 +3144,7 @@
    "area": "静岡県",
    "lat": 34.700791,
    "lng": 137.7321,
-   "review": 3.58,
+   "review": 3.59,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=589"
   },
   {
@@ -3155,7 +3155,7 @@
    "area": "静岡県",
    "lat": 34.971824,
    "lng": 138.38411,
-   "review": 4.1,
+   "review": 4.12,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=172407"
   },
   {
@@ -3166,7 +3166,7 @@
    "area": "香川県",
    "lat": 34.288186,
    "lng": 133.79506,
-   "review": 3.95,
+   "review": 3.94,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=80598"
   },
   {
@@ -3177,7 +3177,7 @@
    "area": "香川県",
    "lat": 34.340452,
    "lng": 134.05353,
-   "review": 3.89,
+   "review": 3.92,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=19840"
   },
   {
@@ -3188,7 +3188,7 @@
    "area": "香川県",
    "lat": 34.226763,
    "lng": 134.01318,
-   "review": 4.14,
+   "review": 4.15,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=80464"
   },
   {
@@ -3199,7 +3199,7 @@
    "area": "高知県",
    "lat": 33.563137,
    "lng": 133.54166,
-   "review": 3.94,
+   "review": 3.95,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=10808"
   },
   {
@@ -3210,7 +3210,7 @@
    "area": "鳥取県",
    "lat": 35.492981,
    "lng": 134.2274,
-   "review": 4.18,
+   "review": 4.17,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=196888"
   },
   {
@@ -3221,7 +3221,7 @@
    "area": "鳥取県",
    "lat": 35.492045,
    "lng": 134.22678,
-   "review": 4.14,
+   "review": 4.15,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=70830"
   },
   {
@@ -3232,7 +3232,7 @@
    "area": "鹿児島県",
    "lat": 31.585274,
    "lng": 130.54131,
-   "review": 4.26,
+   "review": 4.28,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=144497"
   },
   {
@@ -3243,7 +3243,7 @@
    "area": "鹿児島県",
    "lat": 31.586551,
    "lng": 130.54195,
-   "review": 4.25,
+   "review": 4.27,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=192839"
   },
   {
@@ -3265,7 +3265,7 @@
    "area": "鹿児島県",
    "lat": 31.588929,
    "lng": 130.55656,
-   "review": 4.18,
+   "review": 4.19,
    "url": "https://img.travel.rakuten.co.jp/image/tr/api/kw/JBe8h/?f_no=16616"
   }
  ]
